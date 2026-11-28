@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.pyc
+main_yedek.py
+main_74.py
+menu.pdf
+menu_metni.txt
